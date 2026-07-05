@@ -8,7 +8,7 @@ export function SelectTest() {
   return (
     <DyvixSelect
       animation={DYVIX_GLOBAL_ANIMATION.GLITCH}
-      // theme={DYVIX_GLOBAL_THEME.SINGULARITY}
+      theme={DYVIX_GLOBAL_THEME.INDUSTRIAL}
       placeholder={'number'}
       background={'Red'}
       dropdownBackground={'Red'}
