@@ -47,4 +47,10 @@
     "theme": "Crimson",
     "default-animation": "float"
   }
+  {
+  "theme": "Industrial",
+  "dropdown": "industrial-dropdown",
+  "input": "industrial-input"
+}
 ]
+
