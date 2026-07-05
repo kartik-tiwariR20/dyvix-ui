@@ -10,8 +10,8 @@ export function SelectTest() {
       animation={DYVIX_GLOBAL_ANIMATION.GLITCH}
       theme={DYVIX_GLOBAL_THEME.INDUSTRIAL}
       placeholder={'number'}
-      background={'Red'}
-      dropdownBackground={'Red'}
+      //background={'Red'}
+      //dropdownBackground={'Red'}
       className="ex-select"
       type="select"
       elements={[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
